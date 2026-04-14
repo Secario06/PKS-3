@@ -1,0 +1,5 @@
+﻿[18:41:42] OUT GET https://jsonplaceholder.typicode.com/posts => 200 (438 ms)
+Headers: 
+Body: -
+
+[18:41:48] SYSTEM Сервер запущен на http://localhost:8080/

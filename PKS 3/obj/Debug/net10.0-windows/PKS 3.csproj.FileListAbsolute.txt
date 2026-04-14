@@ -1,0 +1,19 @@
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\MainWindow.baml
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\MainWindow.g.cs
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\App.g.cs
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\PKS 3_MarkupCompile.cache
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\PKS 3.g.resources
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\PKS 3.GeneratedMSBuildEditorConfig.editorconfig
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\PKS 3.AssemblyInfoInputs.cache
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\PKS 3.AssemblyInfo.cs
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\PKS 3.csproj.CoreCompileInputs.cache
+D:\mirea\pks\PKS 3\PKS 3\bin\Debug\net10.0-windows\PKS 3.exe
+D:\mirea\pks\PKS 3\PKS 3\bin\Debug\net10.0-windows\PKS 3.deps.json
+D:\mirea\pks\PKS 3\PKS 3\bin\Debug\net10.0-windows\PKS 3.runtimeconfig.json
+D:\mirea\pks\PKS 3\PKS 3\bin\Debug\net10.0-windows\PKS 3.dll
+D:\mirea\pks\PKS 3\PKS 3\bin\Debug\net10.0-windows\PKS 3.pdb
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\PKS 3.dll
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\refint\PKS 3.dll
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\PKS 3.pdb
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\PKS 3.genruntimeconfig.cache
+D:\mirea\pks\PKS 3\PKS 3\obj\Debug\net10.0-windows\ref\PKS 3.dll
